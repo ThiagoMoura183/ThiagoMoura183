@@ -1,58 +1,47 @@
-# Olá! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="40" height="40">
+# Hi there! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="40" height="40">
 
-Meu nome é Thiago Moura, seja muito bem vindo(a) ao meu GitHub!
+My name is Thiago Moura, welcome to my GitHub!
 
-Um pouco mais sobre mim...
-- 📚 Graduado em Ciência da Computação no Centro Universitário Sagrado Coração (UNISAGRADO) - Bauru
-- 💻 Desenvolvedor SDK SAP Business One, C# e PHP na <a href="https://www.linkedin.com/company/manymindsbr/mycompany/">ManyMinds
-- ⚡ Entusiasta de empreendedorismo, tecnologia e programação
+A little more about me...
+- 📚 **BSc in Computer Science** from UNISAGRADO - Bauru, Brazil
+- 💻 SAP Business One SDK, C# and PHP Developer at <a href="https://www.linkedin.com/company/manymindsbr/mycompany/">ManyMinds
+- ⚡ Enthusiast of entrepreneurship, technology, and programming
 
-# 💻 Tecnologias
-<div align="center" style="display: inline_block">
+# 💻 Technologies
+<div align="center">
+  
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,laravel" />
+  </a>
+  <img alt="Thi-CodeIgniter" height="48" width="48" src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" style="margin-bottom:5px;">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,js" />
+  </a>
+  
+  <br>
 
-<img alt="Thi-POSTMAN" height="50" width="50" src="https://skillicons.dev/icons?i=postman">  
-<img alt="Thi-HTML" height="50" width="50" src="https://skillicons.dev/icons?i=html">          
-<!-- <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> -->
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,react,html,css,tailwind,bootstrap&perline=6" />
+  </a>
+  
+  <br>
 
-<img alt="Thi-CSS" height="50" width="50" src="https://skillicons.dev/icons?i=css">        
-<!-- <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"> -->
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mysql,git,bitbucket,postman,phpstorm,visualstudio&perline=6" />
+  </a>
 
-<img alt="Thi-PHP" height="50" width="50" src="https://skillicons.dev/icons?i=php">        
-<!-- <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"> -->
-
-<img alt="Thi-MYSQL" height="50" width="50" src="https://skillicons.dev/icons?i=mysql">
-
-<img alt="Thi-SAP" height="30" width="70" src="https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white">
-    
-</div>
-          
-# ⌛ In Progress (Estudando)
-<div align="center" style="display: inline_block">
-
-<img alt="Thi-PHP" height="50" width="50" src="https://skillicons.dev/icons?i=php">        
-<!-- <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"> -->
-          
-<!-- <img alt="Thi-CodeIgn" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codeigniter/codeigniter-plain.svg"> -->
-          
-<img alt="Thi-JS" height="50" width="50" src="https://skillicons.dev/icons?i=js"> 
-<img alt="Thi-CS" height="50" width="50" src="https://skillicons.dev/icons?i=cs">    
-<!-- <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">  -->
+  <br><br>
+  
+  <img alt="Thi-SAP" height="30" width="70" src="https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white">
 
 </div>
 
-# 📈 Estatísticas
-<div align="center" style="display: inline_block">
-<img src="https://github-readme-stats.vercel.app/api?username=ThiagoMoura183&theme=blue-green">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThiagoMoura183&theme=blue-green">
-</div>
-
-
-# 📫 Me encontre em
+# 📫 Find me at
 
 <div align="center" style="display: inline_block">
-<a href="https://www.linkedin.com/in/thiago-moura-28b572169/" target ="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+<a href="https://www.linkedin.com/in/thiago-moura7" target ="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 <a href="mailto:thiago.moura2000@hotmail.com" target ="_blank"><img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white">
 <a href="mailto:thiago.dsmoura2@gmail.com" target ="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
 </div>
 
-# 🔭 Veja meus repositórios  <img src="https://i.gifer.com/origin/ab/ab17f96aec139d9fb81c663d2e2cd2d0.gif" width="40" height="40">
+# 🔭 Check out my repositories  <img src="https://i.gifer.com/origin/ab/ab17f96aec139d9fb81c663d2e2cd2d0.gif" width="40" height="40">
