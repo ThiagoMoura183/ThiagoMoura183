@@ -1,47 +1,38 @@
-# Hi there! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="40" height="40">
+# Thiago Moura
 
-My name is Thiago Moura, welcome to my GitHub!
+Software Engineer in Bauru, Brazil. I build web products with Next.js and PostgreSQL, and add-ons and integrations for SAP Business One in C#. BSc in Computer Science from UNISAGRADO.
 
-A little more about me...
-- 📚 **BSc in Computer Science** from UNISAGRADO - Bauru, Brazil
-- 💻 SAP Business One SDK, C# and PHP Developer at <a href="https://www.linkedin.com/company/manymindsbr/mycompany/">ManyMinds
-- ⚡ Enthusiast of entrepreneurship, technology, and programming
+## Founder of Nosso Para Sempre
 
-# 💻 Technologies
-<div align="center">
-  
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,laravel" />
-  </a>
-  <img alt="Thi-CodeIgniter" height="48" width="48" src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" style="margin-bottom:5px;">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,js" />
-  </a>
-  
-  <br>
+<p><a href="https://nossoparasempre.com.br">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ThiagoMoura183/ThiagoMoura183/main/assets/nosso-para-sempre-mobile.svg">
+    <img alt="Nosso Para Sempre: retire the wedding spreadsheet. Vendors, payments, guests, invitations, seating and checklist in one place." src="https://raw.githubusercontent.com/ThiagoMoura183/ThiagoMoura183/main/assets/nosso-para-sempre.svg" width="100%">
+  </picture>
+</a></p>
 
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,react,html,css,tailwind,bootstrap&perline=6" />
-  </a>
-  
-  <br>
+[Nosso Para Sempre](https://nossoparasempre.com.br) is a wedding planner for Brazilian couples who organize the party themselves. Vendors, payments, guests, invitations with RSVP, seating and checklist live in one place, linked to each other. I design it, build it and run it.
 
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,git,bitbucket,postman,phpstorm,visualstudio&perline=6" />
-  </a>
+## FlowUp Tecnologia
 
-  <br><br>
-  
-  <img alt="Thi-SAP" height="30" width="70" src="https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white">
+I also founded [FlowUp](https://flowuptecnologia.com.br), my software company. We build websites, integrations, Power BI reports and AI automation for clients, plus our own products:
 
-</div>
+- **[B1Quiz](https://b1quiz.com.br)**: practice quizzes for the SAP Business One certification
+- **[CareUp](https://flowuptecnologia.com.br/careup)**: management for companies that provide school support professionals
 
-# 📫 Find me at
+## What I work with
 
-<div align="center" style="display: inline_block">
-<a href="https://www.linkedin.com/in/thiago-moura7" target ="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-<a href="mailto:thiago.moura2000@hotmail.com" target ="_blank"><img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white">
-<a href="mailto:thiago.dsmoura2@gmail.com" target ="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-</div>
+<p>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThiagoMoura183/ThiagoMoura183/main/assets/stack-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ThiagoMoura183/ThiagoMoura183/main/assets/stack-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThiagoMoura183/ThiagoMoura183/main/assets/stack-dark.svg">
+    <img alt="Web: TypeScript, React, Next.js, Node.js, Tailwind CSS, shadcn/ui, Bootstrap, Sass. AI: Claude Code, T3 Code, MCP, OpenAI, Gemini. SAP and back end: SAP Business One, C# and .NET, PHP, CodeIgniter. Data: PostgreSQL, Drizzle ORM, SQL Server, SAP HANA, MySQL, Power BI. Delivery: Docker, GitHub Actions, Cloudflare, Traefik, Playwright" src="https://raw.githubusercontent.com/ThiagoMoura183/ThiagoMoura183/main/assets/stack-light.svg" width="100%">
+  </picture>
+</p>
 
-# 🔭 Check out my repositories  <img src="https://i.gifer.com/origin/ab/ab17f96aec139d9fb81c663d2e2cd2d0.gif" width="40" height="40">
+I use Claude Code every day inside T3 Code, with skills and agents I wrote for my own workflow. I also built the MCP server that lets those agents work inside FlowUp's internal portal.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/thiago-moura7) · [Outlook](mailto:thiago.moura2000@hotmail.com) · [Gmail](mailto:thiago.dsmoura2@gmail.com)
