@@ -22,12 +22,17 @@ I also founded [FlowUp](https://flowuptecnologia.com.br), my software company. W
 
 ## What I work with
 
+<!-- Two images on purpose: GitHub rewrites theme conditions for people on a fixed theme, so screen size and theme can't share one condition. -->
 <p>
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThiagoMoura183/ThiagoMoura183/main/assets/stack-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ThiagoMoura183/ThiagoMoura183/main/assets/stack-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ThiagoMoura183/ThiagoMoura183/main/assets/empty.svg">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThiagoMoura183/ThiagoMoura183/main/assets/stack-dark.svg">
     <img alt="Web: TypeScript, React, Next.js, Node.js, Tailwind CSS, shadcn/ui, Bootstrap, Sass. AI: Claude Code, T3 Code, MCP, OpenAI, Gemini. SAP and back end: SAP Business One, C# and .NET, PHP, CodeIgniter. Data: PostgreSQL, Drizzle ORM, SQL Server, SAP HANA, MySQL, Power BI. Delivery: Docker, GitHub Actions, Cloudflare, Traefik, Playwright" src="https://raw.githubusercontent.com/ThiagoMoura183/ThiagoMoura183/main/assets/stack-light.svg" width="100%">
+  </picture>
+  <picture>
+    <source media="(min-width: 601px)" srcset="https://raw.githubusercontent.com/ThiagoMoura183/ThiagoMoura183/main/assets/empty.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThiagoMoura183/ThiagoMoura183/main/assets/stack-mobile-dark.svg">
+    <img alt="" src="https://raw.githubusercontent.com/ThiagoMoura183/ThiagoMoura183/main/assets/stack-mobile-light.svg" width="100%">
   </picture>
 </p>
 
